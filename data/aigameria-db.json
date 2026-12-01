@@ -1,0 +1,33 @@
+{
+  "profile": {
+    "handle": "PlayerOne",
+    "displayName": "Self-Custodial Identity",
+    "activeRole": "Player",
+    "region": "Global",
+    "highlightUrl": "",
+    "availableForTryout": false,
+    "referrals": 0,
+    "squadMatches": 0,
+    "inviteCode": "AIG-LINK"
+  },
+  "wallet": {
+    "connected": false,
+    "activeWalletId": "",
+    "wallets": [],
+    "provider": "MetaMask",
+    "address": "",
+    "usdcBalance": 0,
+    "availableRep": 0,
+    "stakedRep": 0,
+    "lifetimeRepEarned": 0
+  },
+  "clubs": [],
+  "sponsorDeals": [],
+  "groups": [],
+  "registeredPeers": [],
+  "storefrontItems": [],
+  "marketListings": [],
+  "escrows": [],
+  "predictions": [],
+  "notifications": []
+}

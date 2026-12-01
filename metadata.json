@@ -1,0 +1,6 @@
+{
+  "name": "Aigameria — دستیار هوشمند گیمینگ",
+  "description": "دستیار چندژانر هوشمند گیمینگ با استیج هولوگرام سه‌بعدی، تحلیل تاکتیکی، پروژکتور ویدیو، گیم‌پد مجازی و چت تیمی.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

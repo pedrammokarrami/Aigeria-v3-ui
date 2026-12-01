@@ -1,0 +1,302 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #05070e;
+    color: #f1f5f9;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  body {
+    min-height: 100dvh;
+    overflow-x: hidden;
+    letter-spacing: 0.01em;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ============================================================================
+   APPLE-STYLE 3D SPECULAR TACTILE BUTTONS, GLASS BEVELS & FLOATING ICON ORBS
+   ============================================================================ */
+
+.apple-3d-btn {
+  position: relative;
+  overflow: hidden;
+  border-top: 1.5px solid rgba(255, 255, 255, 0.34);
+  border-left: 1.5px solid rgba(255, 255, 255, 0.22);
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1.5px solid rgba(0, 0, 0, 0.78);
+  background-color: #0a1020;
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.28),
+    inset 1.5px 0 0 rgba(255, 255, 255, 0.14),
+    inset 0 -3px 8px rgba(0, 0, 0, 0.52),
+    0 5px 0 rgba(3, 6, 14, 0.96),
+    0 14px 28px -10px rgba(0, 0, 0, 0.86);
+  transition:
+    transform 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 140ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 140ms ease;
+}
+
+.apple-3d-btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.18) 0%,
+    rgba(255, 255, 255, 0.04) 32%,
+    transparent 58%,
+    rgba(0, 0, 0, 0.22) 100%
+  );
+  z-index: 2;
+}
+
+.apple-3d-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-top-color: rgba(255, 255, 255, 0.5);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.38),
+    inset 1.5px 0 0 rgba(255, 255, 255, 0.2),
+    inset 0 -3px 8px rgba(0, 0, 0, 0.5),
+    0 7px 0 rgba(3, 6, 14, 0.96),
+    0 20px 36px -10px rgba(0, 0, 0, 0.9);
+}
+
+.apple-3d-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 2px 0 rgba(3, 6, 14, 0.96),
+    0 6px 14px -6px rgba(0, 0, 0, 0.85);
+}
+
+.apple-3d-btn:focus-visible {
+  outline: 2px solid #22d3ee;
+  outline-offset: 2px;
+}
+
+.apple-3d-active-magenta {
+  border-top-color: rgba(249, 168, 212, 0.82);
+  border-left-color: rgba(244, 114, 182, 0.62);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.44),
+    inset 0 -3px 10px rgba(157, 23, 77, 0.52),
+    0 5px 0 #5b0932,
+    0 0 0 1.5px rgba(244, 63, 148, 0.72),
+    0 16px 32px -10px rgba(244, 63, 148, 0.55);
+}
+
+.apple-3d-active-cyan {
+  border-top-color: rgba(165, 243, 252, 0.85);
+  border-left-color: rgba(34, 211, 238, 0.65);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.46),
+    inset 0 -3px 10px rgba(14, 116, 144, 0.52),
+    0 5px 0 #083b4c,
+    0 0 0 1.5px rgba(34, 211, 238, 0.78),
+    0 16px 32px -10px rgba(34, 211, 238, 0.52);
+}
+
+.apple-3d-active-gold {
+  border-top-color: rgba(254, 240, 138, 0.86);
+  border-left-color: rgba(251, 191, 36, 0.65);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.48),
+    inset 0 -3px 10px rgba(180, 83, 9, 0.55),
+    0 5px 0 #572b05,
+    0 0 0 1.5px rgba(251, 191, 36, 0.78),
+    0 16px 32px -10px rgba(251, 191, 36, 0.48);
+}
+
+.apple-3d-active-emerald {
+  border-top-color: rgba(167, 243, 208, 0.84);
+  border-left-color: rgba(52, 211, 153, 0.65);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -3px 10px rgba(4, 120, 87, 0.52),
+    0 5px 0 #033d2c,
+    0 0 0 1.5px rgba(52, 211, 153, 0.76),
+    0 16px 32px -10px rgba(52, 211, 153, 0.48);
+}
+
+.apple-3d-active-violet {
+  border-top-color: rgba(221, 214, 254, 0.84);
+  border-left-color: rgba(167, 139, 250, 0.65);
+  box-shadow:
+    inset 0 1.5px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -3px 10px rgba(109, 40, 217, 0.52),
+    0 5px 0 #34136c,
+    0 0 0 1.5px rgba(167, 139, 250, 0.76),
+    0 16px 32px -10px rgba(167, 139, 250, 0.5);
+}
+
+.apple-3d-orb {
+  background: radial-gradient(
+    circle at 30% 22%,
+    rgba(255, 255, 255, 0.42) 0%,
+    rgba(255, 255, 255, 0.12) 40%,
+    rgba(6, 10, 22, 0.92) 100%
+  );
+  border-top: 1px solid rgba(255, 255, 255, 0.42);
+  border-left: 1px solid rgba(255, 255, 255, 0.28);
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.72);
+  box-shadow:
+    inset 0 2px 3px rgba(255, 255, 255, 0.36),
+    inset 0 -3px 6px rgba(0, 0, 0, 0.74),
+    0 8px 18px -4px rgba(0, 0, 0, 0.85);
+}
+
+/* ============================================================================
+   LIVE GIF-LIKE CAMERA DRIFT / PULSE MOTION BACKDROPS (GPU COMPOSITED)
+   ============================================================================ */
+
+@keyframes gifDriftSlow {
+  0% {
+    transform: scale(1.07) translate3d(0%, 0%, 0);
+  }
+  50% {
+    transform: scale(1.15) translate3d(-2%, -1.4%, 0);
+  }
+  100% {
+    transform: scale(1.07) translate3d(0%, 0%, 0);
+  }
+}
+
+@keyframes gifDriftFast {
+  0% {
+    transform: scale(1.08) translate3d(-1.2%, 0.8%, 0);
+  }
+  50% {
+    transform: scale(1.17) translate3d(1.6%, -1.6%, 0);
+  }
+  100% {
+    transform: scale(1.08) translate3d(-1.2%, 0.8%, 0);
+  }
+}
+
+.gif-motion-bg {
+  animation: gifDriftSlow 10.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.gif-motion-fast {
+  animation: gifDriftFast 6.4s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* ============================================================================
+   PLAYSTATION STORE-SMOOTH DIRECTIONAL STAGGERED ENTRANCES
+   ============================================================================ */
+
+@keyframes enterFromLeft {
+  from {
+    opacity: 0;
+    transform: translate3d(-18px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes enterFromTop {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -14px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes enterFromRight {
+  from {
+    opacity: 0;
+    transform: translate3d(18px, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.anim-left {
+  animation: enterFromLeft 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.anim-top {
+  animation: enterFromTop 240ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.anim-right {
+  animation: enterFromRight 280ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Obsidian game-menu glassmorphic surfaces */
+.glass-panel {
+  background: linear-gradient(180deg, rgba(14, 20, 36, 0.9) 0%, rgba(7, 10, 20, 0.96) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 18px 42px -18px rgba(0, 0, 0, 0.82);
+}
+
+.glass-card {
+  background: linear-gradient(180deg, rgba(16, 23, 40, 0.84) 0%, rgba(8, 12, 24, 0.95) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.09);
+}
+
+.scanline-glass {
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(255, 255, 255, 0.02) 0px,
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070a12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232b3d;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
